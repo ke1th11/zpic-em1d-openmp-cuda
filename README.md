@@ -1,1 +1,0 @@
-# Projeto_Programacao_Paralela
