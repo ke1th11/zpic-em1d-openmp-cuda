@@ -1,0 +1,3 @@
+version,spec_advance_s,emf_advance_s,total_s,Mpart_per_s,cache_references,cache_misses,cache_miss_rate_pct
+baseline,139.354,38.751,210.769,1.36,128876894258,655320071,0.508
+optimized,45.943,14.748,82.093,4.125,85717121323,652961471,0.762

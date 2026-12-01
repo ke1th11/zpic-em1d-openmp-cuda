@@ -1,0 +1,31 @@
+# Build artifacts
+*.o
+*.a
+*.so
+openmp/zpic
+cuda/zpic
+
+# Profiling data (large, tied to a specific binary)
+perf.data
+perf.data.old
+
+# SLURM job output (raw results of interest are kept in results/)
+slurm-*.out
+
+# ZPIC diagnostic output
+openmp/PARTICLES/
+openmp/CHARGE/
+openmp/PHASESPACE/
+openmp/EFLD/
+openmp/J/
+cuda/PARTICLES/
+cuda/CHARGE/
+cuda/PHASESPACE/
+cuda/EFLD/
+cuda/J/
+*.zdf
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
